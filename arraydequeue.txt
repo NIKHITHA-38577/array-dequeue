@@ -1,0 +1,15 @@
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Queue <Integer> pq= new ArrayDeque<>();
+	    Deque<Integer> dq= new ArrayDeque<>();
+	    dq.offerFirst(10);
+	    dq.offerLast(5);
+	    dq.pollLast();
+	    dq.offerFirst(1);
+	    System.out.println(dq);
+	    
+		
+	}
+}
